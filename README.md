@@ -13,7 +13,7 @@
 
 <br/>
 
-I am a passionate **Software Engineer & Mobile App Developer** 📱 specializing in building cross-platform mobile applications with **Flutter & Dart**, alongside strong problem-solving and programming experience in **C++** and **Python**. I love turning ideas into clean, efficient, and user-friendly software 🛠️.
+I am a passionate **Software Engineer & Mobile App Developer** 📱 specializing in building cross-platform mobile applications with **Flutter & Dart**, alongside strong programming and problem-solving experience in **C++** and **Python**. I love turning ideas into clean, efficient, and user-friendly software 🛠️.
 
 <br/>
 
@@ -43,4 +43,35 @@ I am a passionate **Software Engineer & Mobile App Developer** 📱 specializing
     <img src="https://skillicons.dev/icons?i=flutter" alt="Flutter" height="46" />
   </a>
   <a href="https://www.python.org/" target="_blank" rel="noreferrer">
-    <img src="https://skillicons.dev/icons?i=python" alt="Python" height="46
+    <img src="https://skillicons.dev/icons?i=py" alt="Python" height="46" />
+  </a>
+  <a href="https://visualstudio.microsoft.com/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=visualstudio" alt="Visual Studio" height="46" />
+  </a>
+  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" height="46" />
+  </a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=git" alt="Git" height="46" />
+  </a>
+  <a href="https://github.com/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="46" />
+  </a>
+</p>
+
+<br/>
+
+### 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="Ali's GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" height="165" />
+</p>
+
+<br/>
+
+### 🛠️ My Projects
+
+- **[Project Name 1](https://github.com/YOUR_GITHUB_USERNAME/repo-1)** – Brief description of your Flutter app or project.
+- **[Project Name 2](https://github.com/YOUR_GITHUB_USERNAME/repo-2)** – Brief description of your Python or C++ project.
+- **[Project Name 3](https://github.com/YOUR_GITHUB_USERNAME/repo-3)** – Brief description of another project you're proud of.
