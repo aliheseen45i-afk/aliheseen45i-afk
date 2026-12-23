@@ -7,7 +7,7 @@
 <a href="mailto:ali.heseen45i@gmail.com" target="_blank">
   <img align="left" alt="Email" src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
+<a href="https://github.com/aliheseen45i-afk" target="_blank">
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
@@ -23,7 +23,7 @@ I am a passionate **Software Engineer & Mobile App Developer** 📱 specializing
 
 - 🔭 &nbsp; Currently working on **Flutter mobile apps** and personal projects
 - 🌱 &nbsp; Exploring **clean architecture, state management & performance optimization**
-- 👨🏻‍💻 &nbsp; All of my projects are available on [GitHub](https://github.com/YOUR_GITHUB_USERNAME?tab=repositories)
+- 👨🏻‍💻 &nbsp; All of my projects are available on [GitHub](https://github.com/aliheseen45i-afk?tab=repositories)
 - 💬 &nbsp; Ask me about **Flutter, Dart, C++, and Python**
 - 📫 &nbsp; Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/ali-ahmed-hussain-ali-48b14a395?utm_source=share_via&utm_content=profile&utm_medium=member_android) or via [Email](mailto:ali.heseen45i@gmail.com)
 - ⚡ &nbsp; Always learning and improving my coding & problem-solving skills
@@ -64,14 +64,14 @@ I am a passionate **Software Engineer & Mobile App Developer** 📱 specializing
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="Ali's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=aliheseen45i-afk&show_icons=true&theme=tokyonight&hide_border=true" alt="Ali's GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aliheseen45i-afk&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" height="165" />
 </p>
 
 <br/>
 
 ### 🛠️ My Projects
 
-- **[Project Name 1](https://github.com/YOUR_GITHUB_USERNAME/repo-1)** – Brief description of your Flutter app or project.
-- **[Project Name 2](https://github.com/YOUR_GITHUB_USERNAME/repo-2)** – Brief description of your Python or C++ project.
-- **[Project Name 3](https://github.com/YOUR_GITHUB_USERNAME/repo-3)** – Brief description of another project you're proud of.
+- **[Flutter Mobile App](https://github.com/aliheseen45i-afk?tab=repositories)** – Cross-platform mobile app built with Flutter & Dart.
+- **[C++ OOP & Problem Solving](https://github.com/aliheseen45i-afk?tab=repositories)** – Object-oriented systems and algorithmic practice in C++.
+- **[Python Automation & Scripts](https://github.com/aliheseen45i-afk?tab=repositories)** – Utility scripts and tools built with Python.
